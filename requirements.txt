@@ -1,0 +1,5 @@
+tensorflow==2.16.1
+keras==3.13.1
+numpy==1.26.4
+opencv-python-headless==4.9.0.80
+scikit-learn==1.8.0
